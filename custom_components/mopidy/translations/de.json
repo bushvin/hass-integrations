@@ -1,0 +1,27 @@
+{
+    "config": {
+        "abort": {
+            "cannot_connect": "Verbindung zum erkannten Mopidy-Server nicht möglich",
+            "not_mopidy": "Kein Mopidy-Server"
+        },
+        "step": {
+            "discovery_confirm": {
+                "description": "Möchtest du den Mopidy-Server {name} (`{host}:{port}`) zu Home Assistant hinzufügen?",
+                "title": "Mopidy-Server gefunden"
+            },
+            "user": {
+                "title": "Mopidy-Server hinzufügen",
+                "description": "Richte den Host deines Mopidy-Servers ein. Gib den vollständigen Domainnamen (FQDN) oder die IP-Adresse an. Verwende weder „localhost“ noch „127.0.0.1“ oder „::1“.",
+                "data": {
+                    "host": "Hostname",
+                    "name": "Name",
+                    "port": "Port"
+                }
+            }
+        },
+        "error": {
+            "cannot_connect": "Verbindung zum Mopidy-Host nicht möglich",
+            "unknown": "Unbekannter Fehler"
+        }
+    }
+}
